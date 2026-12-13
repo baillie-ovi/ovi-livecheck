@@ -1,6 +1,6 @@
 {
   "name": "ovi-livecheck",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": false,
   "type": "module",
   "description": "Compare the same safe browser journey on preview and live websites.",
