@@ -1,0 +1,10 @@
+{
+  "name": "ovi-livecheck",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Compare the same safe browser journey on preview and live websites.",
+  "license": "MIT",
+  "scripts": { "start": "node server.mjs", "test": "node --test", "check": "node --check server.mjs && node --check public/app.js && node --check runner/livecheck.mjs", "check:journey": "node runner/livecheck.mjs" },
+  "dependencies": { "playwright": "^1.58.2" }
+}
